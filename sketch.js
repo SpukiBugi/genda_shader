@@ -1,5 +1,5 @@
-import vertexShader from '@/assets/shaders/vertex_grok_1';
-import fragmentShader from '@/assets/shaders/fragment_grok_1';
+import vertexShader from '@/assets/shaders_2026/vertex_claude';
+import fragmentShader from '@/assets/shaders_2026/fragment_claude';
 
 const s = p => {
     let img;
